@@ -1,5 +1,8 @@
 #include "arm_math.h"
 #include <math.h>
+#include <motor.h>
+
+
 
 float square(float n) { return n * n; }
 
@@ -36,4 +39,25 @@ bool check_angle(float a, float b, float c) {
   float maxC = (196.0 - b < 180.0) ? (196.0 - b) : 180.0;
   if (c < minC || c > maxC) return false;
   return true;
+}
+
+
+void run_with_velocity(float vx, float vy, float vz, float deltaTime) {
+  // 全局末端位置（在 main.cpp 定义过的要用 extern 引入）
+  extern float absoluteX, absoluteY, absoluteZ;
+  // 1. 根据速度更新末端目标位置
+  absoluteX += vx * deltaTime;
+  absoluteY += vy * deltaTime;
+  absoluteZ += vz * deltaTime;
+
+  // 2. 用逆运动学计算舵机角度
+  float targetA, targetB, targetC;
+  inverse_operation(absoluteX, absoluteY, absoluteZ, &targetA, &targetB, &targetC);
+
+  // 3. 检查角度是否有效并执行
+  if (check_angle(targetA, targetB, targetC)) {
+    em_motor_run_by_angle(targetA, targetB, targetC, 0);
+  } else {
+    Serial.println("Invalid IK solution, stop motion.");
+  }
 }
