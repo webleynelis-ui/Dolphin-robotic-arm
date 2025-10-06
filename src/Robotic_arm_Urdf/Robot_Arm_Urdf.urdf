@@ -1,0 +1,369 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="Robot_Arm_Urdf">
+    <link name="Fixed_Base">
+        <inertial>
+            <origin xyz="-0.0023084211370622484 0.022847180885833117 6.926922557306559e-05" rpy="0.0 0.0 0.0" />
+            <mass value="0.8445906258395853" />
+            <inertia ixx="0.0012211827800159918" iyy="0.0022039632623862483" izz="0.0013408588392549786" ixy="-6.717131365155167e-05" iyz="4.6489975232264744e-07" ixz="-3.210790343252906e-06" />
+        </inertial>
+        <visual name="Fixed_Base_visual">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/Fixed_Base.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Fixed_Base_collision">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/Fixed_Base.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Rotary_Base">
+        <inertial>
+            <origin xyz="-0.0012934468130058015 0.019205874667740347 -0.0015910894967541413" rpy="0.0 -1.2414492297948264e-77 0.0" />
+            <mass value="0.7237496671944533" />
+            <inertia ixx="0.0006071201613593543" iyy="0.0006601648629478841" izz="0.0005948805409652499" ixy="-8.666792074356572e-06" iyz="3.0434750573276464e-05" ixz="2.4322455504457485e-05" />
+        </inertial>
+        <visual name="Rotary_Base_visual">
+            <origin xyz="2.2487158030665544e-33 -2.536611534154076e-09 -1.3138587329208918e-09" rpy="-1.25569022141013e-13 1.9428902930939152e-16 7.16866640069783e-13" />
+            <geometry>
+                <mesh filename="meshes/Rotary_Base.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Rotary_Base_collision">
+            <origin xyz="2.2487158030665544e-33 -2.536611534154076e-09 -1.3138587329208918e-09" rpy="-1.25569022141013e-13 1.9428902930939152e-16 7.16866640069783e-13" />
+            <geometry>
+                <mesh filename="meshes/Rotary_Base.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="BC_Connecting_Rod">
+        <inertial>
+            <origin xyz="-0.006614963003687651 -0.004680355746253668 -0.052266167425904335" rpy="0.0 -0.0 0.0" />
+            <mass value="0.5964512737032673" />
+            <inertia ixx="0.00127515143818192" iyy="0.0012798264680453659" izz="0.00020314101424793638" ixy="9.149208750531906e-06" iyz="5.1847195957663555e-05" ixz="-4.0253174005880745e-05" />
+        </inertial>
+        <visual name="BC_Connecting_Rod_visual">
+            <origin xyz="0.025371084228196637 -0.0038000013138586165 0.005684022688239043" rpy="-1.570796326794896 0.17439501893425075 -1.3427659901480917e-16" />
+            <geometry>
+                <mesh filename="meshes/BC_Connecting_Rod.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="BC_Connecting_Rod_collision">
+            <origin xyz="0.025371084228196637 -0.0038000013138586165 0.005684022688239043" rpy="-1.570796326794896 0.17439501893425075 -1.3427659901480917e-16" />
+            <geometry>
+                <mesh filename="meshes/BC_Connecting_Rod.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="C-axis_Remote_Rensing">
+        <inertial>
+            <origin xyz="0.024527048562662808 0.002360936497430305 0.014153024305525631" rpy="0.0 -0.0 0.0" />
+            <mass value="0.06885701223183514" />
+            <inertia ixx="9.248367420672666e-06" iyy="2.9766119801929308e-05" izz="2.1723930475253005e-05" ixy="-2.112901184451259e-06" iyz="-1.130525518172589e-06" ixz="-1.0822244237252424e-05" />
+        </inertial>
+        <visual name="C-axis_Remote_Rensing_visual">
+            <origin xyz="-3.08797432069241e-14 0.003800001313858268 -2.5366155043116124e-09" rpy="1.5707963267948974 -0.5235322387455622 -2.1466668130979344e-16" />
+            <geometry>
+                <mesh filename="meshes/C-axis_Remote_Rensing.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="C-axis_Remote_Rensing_collision">
+            <origin xyz="-3.08797432069241e-14 0.003800001313858268 -2.5366155043116124e-09" rpy="1.5707963267948974 -0.5235322387455622 -2.1466668130979344e-16" />
+            <geometry>
+                <mesh filename="meshes/C-axis_Remote_Rensing.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="C-axis_Connecting_Rod">
+        <inertial>
+            <origin xyz="0.004755116229297163 0.004500001313860163 -0.06733229797167141" rpy="0.0 -0.0 0.0" />
+            <mass value="0.08974116604028971" />
+            <inertia ixx="0.00015405082844597434" iyy="0.0001551145613467352" izz="2.016216935389522e-06" ixy="-8.131516293641283e-19" iyz="1.1492543028346347e-17" ixz="1.07907433107555e-05" />
+        </inertial>
+        <visual name="C-axis_Connecting_Rod_visual">
+            <origin xyz="0.009510230217594846 0.008500001313858332 -0.1346645999593059" rpy="1.5707963267948974 -0.07050453034065005 1.3128468564621166e-16" />
+            <geometry>
+                <mesh filename="meshes/C-axis_Connecting_Rod.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="C-axis_Connecting_Rod_collision">
+            <origin xyz="0.009510230217594846 0.008500001313858332 -0.1346645999593059" rpy="1.5707963267948974 -0.07050453034065005 1.3128468564621166e-16" />
+            <geometry>
+                <mesh filename="meshes/C-axis_Connecting_Rod.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Upper_Horizontal_Honnecting_Rod">
+        <inertial>
+            <origin xyz="-0.050033048595226275 0.0022442273658468226 0.051881440623657266" rpy="0.0 -0.0 0.0" />
+            <mass value="0.09600706059122026" />
+            <inertia ixx="0.0001061629036454158" iyy="0.00019147544525504028" izz="8.643386892456101e-05" ixy="-1.1130378861666035e-06" iyz="1.178186483854842e-06" ixz="9.359000141112334e-05" />
+        </inertial>
+        <visual name="Upper_Horizontal_Honnecting_Rod_visual">
+            <origin xyz="4.610234931590185e-09 0.0019999986861411268 8.126768946681295e-10" rpy="-1.5707963267948957 0.7946139974799694 5.317149374871699e-16" />
+            <geometry>
+                <mesh filename="meshes/Upper_Horizontal_Honnecting_Rod.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Upper_Horizontal_Honnecting_Rod_collision">
+            <origin xyz="4.610234931590185e-09 0.0019999986861411268 8.126768946681295e-10" rpy="-1.5707963267948957 0.7946139974799694 5.317149374871699e-16" />
+            <geometry>
+                <mesh filename="meshes/Upper_Horizontal_Honnecting_Rod.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Lower_Horizontal_Connecting_Rod">
+        <inertial>
+            <origin xyz="0.003401297692644043 0.004525503305649607 -0.06725407368510983" rpy="0.0 -0.0 0.0" />
+            <mass value="0.09205486652852675" />
+            <inertia ixx="0.0001611874085538003" iyy="0.0001632754201548372" izz="3.066422372731924e-06" ixy="3.031400141172982e-08" iyz="1.5826809062391336e-07" ixz="-1.0729363806907734e-05" />
+        </inertial>
+        <visual name="Lower_Horizontal_Connecting_Rod_visual">
+            <origin xyz="-3.0309601939393363e-09 0.0004999986861410033 -2.766458919722936e-09" rpy="-1.570796326794896 0.07050453034071072 -2.0692183909401665e-16" />
+            <geometry>
+                <mesh filename="meshes/Lower_Horizontal_Connecting_Rod.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Lower_Horizontal_Connecting_Rod_collision">
+            <origin xyz="-3.0309601939393363e-09 0.0004999986861410033 -2.766458919722936e-09" rpy="-1.570796326794896 0.07050453034071072 -2.0692183909401665e-16" />
+            <geometry>
+                <mesh filename="meshes/Lower_Horizontal_Connecting_Rod.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Triangular_Connecting_Rod">
+        <inertial>
+            <origin xyz="0.007174497834467422 0.006180099720776729 0.009995328290439077" rpy="0.0 2.736911063134409e-48 0.0" />
+            <mass value="0.07300500676556879" />
+            <inertia ixx="5.100275808320695e-06" iyy="1.898867550601413e-05" izz="1.5149878289369537e-05" ixy="-8.961805655129567e-07" iyz="-6.765512881217252e-08" ixz="-1.3006191139699746e-06" />
+        </inertial>
+        <visual name="Triangular_Connecting_Rod_visual">
+            <origin xyz="2.0233481801135154e-09 0.010500001313858887 1.4387152447170593e-09" rpy="1.5707963267948972 -7.052313482435702e-13 1.942890293088733e-16" />
+            <geometry>
+                <mesh filename="meshes/Triangular_Connecting_Rod.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Triangular_Connecting_Rod_collision">
+            <origin xyz="2.0233481801135154e-09 0.010500001313858887 1.4387152447170593e-09" rpy="1.5707963267948972 -7.052313482435702e-13 1.942890293088733e-16" />
+            <geometry>
+                <mesh filename="meshes/Triangular_Connecting_Rod.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="CD_Connecting_Rod">
+        <inertial>
+            <origin xyz="-0.040128617916591634 -0.010249460386969647 0.020838018795499486" rpy="0.0 -2.736911063134409e-48 0.0" />
+            <mass value="0.38035323841887764" />
+            <inertia ixx="0.0006591597597145752" iyy="0.0011176800734252128" izz="0.0005788017141858072" ixy="-3.1269225657429796e-05" iyz="2.564797108490623e-05" ixz="0.0004892495281887519" />
+        </inertial>
+        <visual name="CD_Connecting_Rod_visual">
+            <origin xyz="2.0233478092990252e-09 -0.011500001313858239 -1.4387159552597951e-09" rpy="-1.5707963267948957 0.6909803179652457 3.9304214756132184e-16" />
+            <geometry>
+                <mesh filename="meshes/CD_Connecting_Rod.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="CD_Connecting_Rod_collision">
+            <origin xyz="2.0233478092990252e-09 -0.011500001313858239 -1.4387159552597951e-09" rpy="-1.5707963267948957 0.6909803179652457 3.9304214756132184e-16" />
+            <geometry>
+                <mesh filename="meshes/CD_Connecting_Rod.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Jaw_Bracket">
+        <inertial>
+            <origin xyz="-0.021124480524772143 0.009493668043607446 -0.0007916870307697898" rpy="0.0 -0.0 0.0" />
+            <mass value="0.1350457076334148" />
+            <inertia ixx="1.9584568153646967e-05" iyy="4.119786408603426e-05" izz="3.913687762342787e-05" ixy="1.674618894882728e-08" iyz="-2.728273934522004e-08" ixz="5.389857353891606e-06" />
+        </inertial>
+        <visual name="Jaw_Bracket_visual">
+            <origin xyz="3.3062944559958397e-09 0.009499998686141717 -1.6278091408139518e-09" rpy="-1.5707963267948961 0.3490658503997293 -3.98102670298309e-16" />
+            <geometry>
+                <mesh filename="meshes/Jaw_Bracket.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Jaw_Bracket_collision">
+            <origin xyz="3.3062944559958397e-09 0.009499998686141717 -1.6278091408139518e-09" rpy="-1.5707963267948961 0.3490658503997293 -3.98102670298309e-16" />
+            <geometry>
+                <mesh filename="meshes/Jaw_Bracket.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Upper_Jaw_Gear">
+        <inertial>
+            <origin xyz="-0.015265530605399195 0.00991090121963273 0.0031073563622622904" rpy="0.0 -0.0 0.0" />
+            <mass value="0.029521927001507683" />
+            <inertia ixx="1.2300052538612703e-06" iyy="1.087179948240256e-05" izz="1.1205967814856927e-05" ixy="2.438559718098319e-06" iyz="7.382838595663645e-08" ixz="-4.006550667838126e-07" />
+        </inertial>
+        <visual name="Upper_Jaw_Gear_visual">
+            <origin xyz="0.017744357878942588 -0.010715129736625712 0.007583373351095959" rpy="-3.1415926535897922 0.1745329251994327 -0.349065850399728" />
+            <geometry>
+                <mesh filename="meshes/Upper_Jaw_Gear.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Upper_Jaw_Gear_collision">
+            <origin xyz="0.017744357878942588 -0.010715129736625712 0.007583373351095959" rpy="-3.1415926535897922 0.1745329251994327 -0.349065850399728" />
+            <geometry>
+                <mesh filename="meshes/Upper_Jaw_Gear.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Lower_Jaw_Gear">
+        <inertial>
+            <origin xyz="-0.018477479298240472 0.010020575244921429 -0.006165602681922509" rpy="0.0 -0.0 0.0" />
+            <mass value="0.02391751935395245" />
+            <inertia ixx="1.2872105407701374e-06" iyy="8.605251791587326e-06" izz="8.711960523076013e-06" ixy="2.111275406238729e-06" iyz="3.7721809336824827e-07" ixz="-1.6490580791833192e-06" />
+        </inertial>
+        <visual name="Lower_Jaw_Gear_visual">
+            <origin xyz="0.017897725581880426 -0.009753720354458829 -0.00311751802482545" rpy="-3.1415926535897927 -0.5235987503170935 -0.3490658503997296" />
+            <geometry>
+                <mesh filename="meshes/Lower_Jaw_Gear.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Lower_Jaw_Gear_collision">
+            <origin xyz="0.017897725581880426 -0.009753720354458829 -0.00311751802482545" rpy="-3.1415926535897927 -0.5235987503170935 -0.3490658503997296" />
+            <geometry>
+                <mesh filename="meshes/Lower_Jaw_Gear.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Servo">
+        <inertial>
+            <origin xyz="-0.004949996377713047 -0.012887101160391224 -0.024072858819734907" rpy="0.0 -0.0 0.0" />
+            <mass value="0.24940558043545602" />
+            <inertia ixx="6.669116942636358e-05" iyy="4.311875367963539e-05" izz="3.965184843188007e-05" ixy="-1.7537435587945682e-11" iyz="-5.944994744664267e-07" ixz="6.639095713077345e-12" />
+        </inertial>
+        <visual name="Servo_visual">
+            <origin xyz="0.0049999999999618 -0.03269999868614176 -0.004050002536608357" rpy="3.141592653589793 1.5707963267941798 0" />
+            <geometry>
+                <mesh filename="meshes/Servo.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Servo_collision">
+            <origin xyz="0.0049999999999618 -0.03269999868614176 -0.004050002536608357" rpy="3.141592653589793 1.5707963267941798 0" />
+            <geometry>
+                <mesh filename="meshes/Servo.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Servo_Turntable">
+        <inertial>
+            <origin xyz="-9.180434190625419e-15 -2.5366530209680604e-09 -0.000739172825020509" rpy="0.0 -0.0 0.0" />
+            <mass value="0.006141517375556434" />
+            <inertia ixx="1.5937727321137257e-07" iyy="1.5937727210447865e-07" izz="3.024925587741614e-07" ixy="9.583106301504132e-16" iyz="8.029872339970767e-19" ixz="-4.631152639112887e-19" />
+        </inertial>
+        <visual name="Servo_Turntable_visual">
+            <origin xyz="-3.084643651618535e-14 -2.536615486548044e-09 0.00044999868614173323" rpy="3.141592653589793 -6.855360689787921e-16 2.094328565540459" />
+            <geometry>
+                <mesh filename="meshes/Servo_Turntable.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Servo_Turntable_collision">
+            <origin xyz="-3.084643651618535e-14 -2.536615486548044e-09 0.00044999868614173323" rpy="3.141592653589793 -6.855360689787921e-16 2.094328565540459" />
+            <geometry>
+                <mesh filename="meshes/Servo_Turntable.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="Fixed_Base_旋转-1" type="revolute">
+        <origin xyz="-2.5526834045733127e-25 0.04100000253661154 1.3138587151573234e-09" rpy="-7.494005416219803e-16 -1.9428902930940227e-16 -4.545194668753893e-32" />
+        <parent link="Fixed_Base" />
+        <child link="Rotary_Base" />
+        <axis xyz="2.4651903288156745e-32 -1.0 9.860761315262648e-32" />
+        <limit lower="-0.785398" upper="0.785398" effort="1000000" velocity="1000000" />
+    </joint>
+    <joint name="Rotary_Base_旋转-2" type="revolute">
+        <origin xyz="-0.006999999999999999 0.04299999999999999 0.003799999999999999" rpy="1.5707963267948966 -2.1895288505075264e-47 1.5357598169883978e-32" />
+        <parent link="Rotary_Base" />
+        <child link="BC_Connecting_Rod" />
+        <axis xyz="0.0 -1.0 0.0" />
+        <limit lower="-1.22173" upper="0.261799" effort="1000000" velocity="1000000" />
+    </joint>
+    <joint name="Rotary_Base_旋转-13" type="continuous">
+        <origin xyz="0.027768630000000002 0.05565474 -0.023000000000000003" rpy="1.5707963267948966 -2.1895288505075264e-47 1.5357598169883978e-32" />
+        <parent link="Rotary_Base" />
+        <child link="Lower_Horizontal_Connecting_Rod" />
+        <axis xyz="0.0 -1.0 0.0" />
+    </joint>
+    <joint name="BC_Connecting_Rod_旋转-14" type="continuous">
+        <origin xyz="-0.00951023 -0.0048 -0.13466460000000002" rpy="3.141592653589793 -1.5357598169883855e-32 0.0" />
+        <parent link="BC_Connecting_Rod" />
+        <child link="Triangular_Connecting_Rod" />
+        <axis xyz="0.0 -0.9999999999999999 -9.860761315262648e-32" />
+    </joint>
+    <joint name="Lower_Horizontal_Connecting_Rod_旋转-15" type="continuous">
+        <origin xyz="-0.009510230000000001 0.0085 -0.13466461" rpy="0.0 3.3946208406429386e-32 0.0" />
+        <parent link="Lower_Horizontal_Connecting_Rod" />
+        <child link="Triangular_Connecting_Rod" />
+        <axis xyz="0.0 -1.0 0.0" />
+    </joint>
+    <joint name="BC_Connecting_Rod_旋转-17" type="revolute">
+        <origin xyz="-0.00951023 0.0077 -0.13466460000000002" rpy="0.0 -1.5357598169883855e-32 0.0" />
+        <parent link="BC_Connecting_Rod" />
+        <child link="CD_Connecting_Rod" />
+        <axis xyz="0.0 -0.9999999999999999 -9.860761315262648e-32" />
+        <limit lower="-0.610865" upper="0.959931" effort="1000000" velocity="1000000" />
+    </joint>
+    <joint name="CD_Connecting_Rod_旋转-18" type="continuous">
+        <origin xyz="0.05196352 -0.0019999999999999996 -0.029996539999999995" rpy="3.141592653589793 2.465190328815662e-32 2.430865342914509e-63" />
+        <parent link="CD_Connecting_Rod" />
+        <child link="C-axis_Connecting_Rod" />
+        <axis xyz="0.0 -1.0 0.0" />
+    </joint>
+    <joint name="Jaw_Bracket_旋转-24" type="revolute">
+        <origin xyz="-0.016216570000000007 -0.0014999999999999992 0.010159059999999994" rpy="1.5707963267948966 -4.930380657631324e-32 0.0" />
+        <parent link="Jaw_Bracket" />
+        <child link="Lower_Jaw_Gear" />
+        <axis xyz="-0.34202 -0.939693 0.0" />
+        <limit lower="-0.261799" upper="0.785398" effort="1000000" velocity="1000000" />
+    </joint>
+    <joint name="Jaw_Bracket_旋转-25" type="revolute">
+        <origin xyz="-0.016216570000000007 0.020499999999999997 0.010159059999999994" rpy="1.5707963267948966 -4.930380657631324e-32 0.0" />
+        <parent link="Jaw_Bracket" />
+        <child link="Upper_Jaw_Gear" />
+        <axis xyz="-0.34202 -0.939693 0.0" />
+        <limit lower="-0.698132" upper="0.523599" effort="1000000" velocity="1000000" />
+    </joint>
+    <joint name="Rotary_Base_刚性-26" type="fixed">
+        <origin xyz="-0.0020499999999999997 0.057300000000000004 0.033" rpy="-1.5707963267948966 -2.1895288505075264e-47 1.5357598169883978e-32" />
+        <parent link="Rotary_Base" />
+        <child link="Servo" />
+    </joint>
+    <joint name="Servo_旋转-27" type="revolute">
+        <origin xyz="-0.00495 0.0123 -0.014300000000000016" rpy="1.5707963267948966 -9.294305118272767e-33 0.0" />
+        <parent link="Servo" />
+        <child link="Servo_Turntable" />
+        <axis xyz="0.0 3.830856201057755e-33 -1.0" />
+        <limit lower="-2.094395" upper="-1.047198" effort="1000000" velocity="1000000" />
+    </joint>
+    <joint name="Servo_Turntable_刚性-28" type="fixed">
+        <origin xyz="0.0 0.0 -0.0022" rpy="-1.5707963267948966 -0.0 0.0" />
+        <parent link="Servo_Turntable" />
+        <child link="C-axis_Remote_Rensing" />
+    </joint>
+    <joint name="C-axis_Connecting_Rod_旋转-29" type="continuous">
+        <origin xyz="0.009510229999999998 0.0005000000000000004 -0.1346646" rpy="3.141592653589793 6.162975822039156e-33 0.0" />
+        <parent link="C-axis_Connecting_Rod" />
+        <child link="C-axis_Remote_Rensing" />
+        <axis xyz="0.0 -0.9999999999999999 -0.0" />
+    </joint>
+    <joint name="CD_Connecting_Rod_旋转-32" type="continuous">
+        <origin xyz="-0.10158123999999999 -0.021 0.10347102000000001" rpy="0.0 2.465190328815662e-32 2.430865342914509e-63" />
+        <parent link="CD_Connecting_Rod" />
+        <child link="Jaw_Bracket" />
+        <axis xyz="0.0 -1.0 0.0" />
+    </joint>
+    <joint name="Triangular_Connecting_Rod_旋转-34" type="continuous">
+        <origin xyz="-0.014141329999999999 0.0010000000000000009 0.016852979999999997" rpy="3.141592653589793 -2.1714362430090748e-32 -2.1412014503623152e-63" />
+        <parent link="Triangular_Connecting_Rod" />
+        <child link="Upper_Horizontal_Honnecting_Rod" />
+        <axis xyz="0.0 -1.0 -0.0" />
+    </joint>
+    <joint name="Jaw_Bracket_旋转-35" type="continuous">
+        <origin xyz="-0.014141320000000021 0.014000000000000002 -0.016852980000000014" rpy="0.0 -4.930380657631324e-32 0.0" />
+        <parent link="Jaw_Bracket" />
+        <child link="Upper_Horizontal_Honnecting_Rod" />
+        <axis xyz="0.0 -1.0 0.0" />
+    </joint>
+</robot>
